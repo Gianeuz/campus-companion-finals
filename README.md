@@ -44,5 +44,18 @@ as a preview target with `flutter run -d chrome`. Run `flutter analyze` and
 5. Use the app-bar back arrow to return to Home. Show the GitHub commit history
    and explain the changes in the relevant commits.
 
+## Code walkthrough
+
+- **Navigation.** Home opens the profile with `Navigator.of(context).pushNamed('/profile')`.
+  The Profile app bar pops that route so the user returns to Home. The Drawer
+  closes before opening About or returning to Home.
+- **Resource details.** Each list item passes its selected `CampusResource` to
+  `ResourceDetailScreen(resource: resource)`. The detail screen reads the ID,
+  title, description, and rating from that object.
+- **Community profile.** The Profile screen calls `widget.loadProfile()` and
+  gives the resulting future to `FutureBuilder<CommunityProfile>`. Refresh
+  and Retry replace the future, so the same builder shows loading, the new
+  profile, or a readable error.
+
 See the [Random User API documentation](https://randomuser.me/documentation)
 for its response format. The app retains only the profile fields it displays.
