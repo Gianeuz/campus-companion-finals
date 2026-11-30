@@ -6,14 +6,14 @@ and Navigator for Home, About, Profile, and detail screens.
 
 GitHub repository: [Gianeuz/campus-companion-finals](https://github.com/Gianeuz/campus-companion-finals)
 
-## Group roster and coding assignments
+## Contributors and coding assignments
 
 | Member | Assigned feature | Main files |
 | --- | --- | --- |
 | Jeewell Nosa | Home, About, Drawer, and stack navigation | `lib/main.dart`, `lib/screens/campus_screens.dart`, `lib/widgets/campus_layout.dart` |
-| Rica Mae Binato | Resource model, selectable list, and resource detail | `lib/campus_resource.dart`, `lib/screens/campus_screens.dart` |
+| BINATO, RICA MAE A. | Resource model, selectable list, and resource detail | `lib/campus_resource.dart`, `lib/screens/campus_screens.dart` |
 | Gian Ticaya | Random User request, JSON parsing, and API error handling | `lib/community_profile.dart`, `test/community_profile_test.dart` |
-| Shazaanee | Community profile, details, refresh, and retry | `lib/screens/profile_screen.dart`, `test/widget_test.dart` |
+| Shazaanee Pucan | Community profile, details, refresh, and retry | `lib/screens/profile_screen.dart`, `test/widget_test.dart` |
 
 ## Run on Android
 
