@@ -1,6 +1,6 @@
 {
-    "name": "campus_companion_finals",
-    "short_name": "campus_companion_finals",
+    "name": "Campus Companion",
+    "short_name": "Campus Companion",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
